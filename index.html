@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Recipe page</title>
+
+  <style>
+          *,
+          *::before,
+          *::after {
+                  box-sizing: border-box;
+                    }
+    body{
+      background-color:hsl(30, 54%, 90%);
+      color:rgb(38, 38, 38);
+      line-height: 1.7;
+    }
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    img{
+      display:block;
+      max-width:100%;
+      margin-inline:auto;
+      height:auto;
+      border-radius:10px;
+    }
+    .container{
+      margin-inline:auto;
+      background-color:white;
+      padding:40px;
+      margin-top:0;
+      margin-bottom:0;
+      border-radius:10px;
+      width:min(100%,650px);
+    }
+    @media (min-width: 650px) {
+      body {
+        padding: 48px 24px;
+      }
+
+      .container {
+        padding: 40px;
+        margin-top: 50px;
+        margin-bottom: 50px;
+        border-radius: 20px;
+      }
+    }
+    .prep{
+      background-color:rgb(254, 242, 247);
+      padding:15px;
+      border-radius:10px;
+    }
+    .prep h3{
+      color:hsl(332, 51%, 32%);
+    }
+    li{
+      padding-left:20px;
+      
+    }
+    .prep ul li::marker{
+      color:hsl(332, 51%, 32%);
+    }
+    h2{
+      color:hsl(14, 45%, 36%)
+    }
+    strong{
+      color:rgb(58, 58, 58);
+    }
+    .ing ul{
+      list-style-type:square;
+      
+    }
+    .ing ul li::marker{
+      color:hsl(14, 45%, 36%);
+      font-size:14px;
+    }
+    .ins ol li::marker{
+      color:hsl(14, 45%, 36%);
+      font-weight:bold;
+    }
+    .nutrition{
+      width:100%;
+      border-collapse:collapse;
+    }
+    .nutrition tr{
+      border-bottom:1px solid black;
+    }
+    .nutrition tr:last-child{
+      border-bottom:none;
+    }
+    .nutrition td,.nutrition th{
+      
+      text-align:left;
+    }
+    .nutrition th{
+      font-weight:400;
+      padding-left:32px;
+    }
+    .nutrition td{
+      font-weight:700;
+      color:hsl(14, 45%, 36%);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="assets/images/image-omelette.jpeg" alt="omlette">
+      <h1>Simple Omelette Recipe</h1>
+
+      <p>
+        An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
+      to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+      </p>
+      <div class="prep">
+        <h3>Preparation time</h3>
+            <ul>
+              <li><strong>Total</strong>: Approximately 10 minutes</li>
+              <li><strong>Preparation</strong>: 5 minutes</li>
+              <li><strong>Cooking</strong>: 5 minutes</li>
+            </ul>
+      </div>
+      
+<div class="ing">
+        <h2>Ingredients</h2>
+        <ul>
+          <li>2-3 large eggs</li>
+          <li>Salt, to taste</li>
+          <li>Pepper, to taste</li>
+          <li>1 tablespoon of butter or oil</li>
+          <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+        </ul>
+</div>
+
+<hr>
+        <div class="ins">
+        <h2>Instructions</h2>
+              <ol>
+                <li><b>Beat the eggs</b>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. 
+                    You can add a tablespoon of water or milk for a fluffier texture.</li>
+                <li><b>Heat the pan</b>: Place a non-stick frying pan over medium heat and add butter or oil.</li>
+                <li><b>Cook the omelette</b>: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure 
+                    the eggs evenly coat the surface.</li>
+                <li><b>Add fillings (optional)</b>: When the eggs begin to set at the edges but are still slightly runny in the 
+                    middle, sprinkle your chosen fillings over one half of the omelette.</li>
+                <li><b>Fold and serve</b>: As the omelette continues to cook, carefully lift one edge and fold it over the 
+                    fillings. Let it cook for another minute, then slide it onto a plate.</li>
+                <li><b>Enjoy</b>: Serve hot, with additional salt and pepper if needed.</li>
+              </ol>
+        </div>
+      
+<hr>
+      <h2>Nutrition</h2>
+
+      <p>The table below shows nutritional values per serving without the additional fillings.</p>
+      <table class="nutrition">
+        <tbody>
+          <tr>
+            <th scope="row">Calories</th>
+            <td>277kcal</td>
+          </tr>
+          <tr>
+            <th scope="row">Carbs</th>
+            <td>0g</td>
+          </tr>
+          <tr>
+            <th scope="row">Protein</th>
+            <td>20g</td>
+          </tr>
+          <tr>
+            <th scope="row">Fat</th>
+            <td>22g</td>
+          </tr>
+        </tbody>
+      </table>
+
+      
+      
+
+  </div>
+
+  
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+</body>
+</html>
