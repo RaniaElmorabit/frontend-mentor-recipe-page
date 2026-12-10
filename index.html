@@ -9,15 +9,52 @@
   <title>Frontend Mentor | Recipe page</title>
 
   <style>
-          *,
-          *::before,
-          *::after {
-                  box-sizing: border-box;
-                    }
+    @font-face {
+  font-family: 'Young Serif';
+  src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf') format('ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Regular.ttf') format('ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-SemiBold.ttf') format('ttf');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  src: url('./assets/fonts/outfit/static/Outfit-Bold.ttf') format('ttf');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+    *,
+    *::before,
+    *::after {
+          box-sizing: border-box;
+    }
     body{
       background-color:hsl(30, 54%, 90%);
       color:rgb(38, 38, 38);
       line-height: 1.7;
+      font-family: 'Outfit', sans-serif;
+      font-weight: 400;
+    }
+    h1,h2 {
+  font-family: 'Young Serif', serif;
+  font-weight: 600;
     }
     .attribution { font-size: 0.6875rem; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); }
@@ -56,6 +93,8 @@
     }
     .prep h3{
       color:hsl(332, 51%, 32%);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 600;
     }
     li{
       padding-left:20px;
